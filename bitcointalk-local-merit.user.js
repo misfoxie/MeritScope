@@ -3,7 +3,7 @@
 // @namespace    https://bitcointalk.org/local-merit-stats
 // @version      1.2.0
 // @description  Local board merit analytics for BitcoinTalk: tracks Merit Received, sMerit Generated, Merit Sent, and Return Rate per member using the full Ninjastic.space merit archive.
-// @author       you
+// @author       misfoxie
 // @match        https://bitcointalk.org/*
 // @match        http://bitcointalk.org/*
 // @grant        GM_xmlhttpRequest
